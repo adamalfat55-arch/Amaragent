@@ -1,2 +1,2 @@
-# 1796100099446
-bash build.sh
+# 1796100274293
+adb shell am start -n com.example.myapp/.MainActivity
