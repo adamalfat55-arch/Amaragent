@@ -1,2 +1,2 @@
-# 1796100274293
-adb shell am start -n com.example.myapp/.MainActivity
+# 1797509933702
+python3 -m unittest -v
